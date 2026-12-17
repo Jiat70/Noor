@@ -1,0 +1,6 @@
+{
+  "name": "Noor Falak",
+  "description": "Islamic planetary hours, sidereal lunar mansions, daily and yearly Qur'an Surah and 99 Names of Allah reading movements with Abjad calculation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
